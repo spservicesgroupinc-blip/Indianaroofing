@@ -1,11 +1,19 @@
-<div align="center">
+# Indiana Roofing Restoration App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Deployment to Vercel
 
-  <h1>Built with AI Studio</h2>
+This app is ready to be deployed to Vercel.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Steps to Deploy:
+1. Connect your repository to Vercel.
+2. The framework should automatically be detected as **Vite**.
+3. Build Command: `npm run build`
+4. Output Directory: `dist`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Environment Variables
+You MUST configure the following Environment Variables in your Vercel project settings before deploying:
 
-</div>
+- `GEMINI_API_KEY`: Your Google Gemini API Key (required for the Chatbot)
+- `VITE_GAS_WEB_APP_URL`: Your Google Apps Script Web App URL (required for the Contact form and Chatbot lead generation)
+
+Once deployed, the `vercel.json` file ensures that routing handles all URLs to support the single-page application experience.
